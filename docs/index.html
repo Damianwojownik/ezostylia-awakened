@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Osadź Tarot TAK/NIE z trzech kart lub Kartę dnia Ezostylii na swoim blogu. Zobacz podgląd i skopiuj gotowy kod po polsku, angielsku lub niemiecku.">
+  <meta name="robots" content="noindex, follow">
+  <title>Widget Tarota na bloga | Ezostylia</title>
+  <link rel="stylesheet" href="./page.css">
+  <script defer src="./page.js"></script>
+</head>
+<body>
+  <header class="site-header"><a href="https://ezostylia.com/">EZOSTYLIA</a></header>
+  <main>
+    <div class="summary">
+      <h1 id="heading">Tarot na Twojej stronie</h1>
+      <p id="lead">Dodaj interaktywny Tarot TAK/NIE z trzech kart lub Kartę dnia do bloga albo witryny.</p>
+    </div>
+    <div class="grid">
+      <section>
+        <h2 id="preview-label">Podgląd</h2>
+        <iframe id="preview" title="Widget tarota Ezostylii" src="./embed/karta-dnia/?lang=pl&amp;mode=three" width="100%" height="330"
+          sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer"></iframe>
+      </section>
+      <section class="setup">
+        <h2 id="setup-label">Dodaj do swojej witryny</h2>
+        <label id="mode-label" for="mode">Rodzaj widgetu</label>
+        <select id="mode">
+          <option value="three" id="three-label">Tarot TAK/NIE • 3 karty</option>
+          <option value="daily" id="daily-label">Karta dnia</option>
+        </select>
+        <label id="lang-label" for="language">Język widgetu</label>
+        <select id="language">
+          <option value="pl">Polski</option>
+          <option value="en">English</option>
+          <option value="de">Deutsch</option>
+        </select>
+        <p id="instruction">Wklej kod w bloku „Własny HTML” w WordPressie lub w kodzie dowolnej strony obsługującej iframe.</p>
+        <label id="code-label" for="embed-code">Kod HTML</label>
+        <textarea id="embed-code" readonly rows="7" spellcheck="false"><iframe title="Widget tarota Ezostylii" src="https://damianwojownik.github.io/ezostylia-awakened/embed/karta-dnia/?lang=pl&amp;mode=three"
+  width="100%" height="330" loading="lazy"
+  sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"
+  referrerpolicy="no-referrer" style="border:0;max-width:440px"></iframe></textarea>
+        <button id="copy" type="button" hidden>Skopiuj kod</button>
+        <p id="status" role="status"></p>
+        <p id="terms">Widget jest bezpłatny i nie wymaga konta. W trybie Karty dnia wszyscy czytelnicy widzą tę samą kartę danego dnia.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
