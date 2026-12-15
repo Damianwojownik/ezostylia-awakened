@@ -18,5 +18,10 @@ Redefining the $4.5 trillion wellness market by moving beyond static apps into "
 - `KICKSTARTER_PACK_ENGLISH_V2.md`: Complete copy-paste documentation for the crowdfunding campaign.
 - `GALLERY.md`: Links and descriptions for over 80 high-resolution cinematic game assets.
 
+### Explore the ideas behind Awakened
+
+- Try a [free three-card tarot reading](https://ezostylia.com/en/free-tarot-reading/?utm_source=github&utm_medium=referral&utm_campaign=awakened_readme&utm_content=tarot_en) in English.
+- Explore the birth-date archetypes behind the game in [Mapa Życia](https://ezostylia.com/mapa-zycia?utm_source=github&utm_medium=referral&utm_campaign=awakened_readme&utm_content=life_map_pl). This tool is in Polish.
+
 ### Links
 - **Official Website:** [ezostylia.com](https://ezostylia.com)
