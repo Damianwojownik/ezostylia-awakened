@@ -20,3 +20,5 @@ Redefining the $4.5 trillion wellness market by moving beyond static apps into "
 
 ### Links
 - **Official Website:** [ezostylia.com](https://ezostylia.com)
+- **Explore the official Ezostylia tool directory:** [Ezostylia Connect](https://ezostylia.github.io/ezostylia-connect/) — 109 public tool links and shareable HTML cards (PL / EN / DE). The full hosted services remain on Ezostylia.com.
+- **Official Connect repository:** [Ezostylia/ezostylia-connect](https://github.com/Ezostylia/ezostylia-connect)
